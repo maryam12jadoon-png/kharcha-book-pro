@@ -1,0 +1,9 @@
+.input-field {
+  @apply w-full px-6 py-4 rounded-xl border border-gray-300 focus:outline-none focus:border-green-600 text-lg;
+}
+.expense-item {
+  @apply bg-white p-5 rounded-xl shadow-md flex justify-between items-center border-r-4 border-green-600;
+}
+.delete-btn {
+  @apply text-red-600 font-bold text-xl hover:scale-125 transition;
+}

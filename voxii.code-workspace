@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "D:/fyp/voxii"
+		},
+		{
+			"path": "../AetherAI"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "AetherAI"
+	}
+}
